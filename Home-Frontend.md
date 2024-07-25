@@ -1,12 +1,3 @@
-Welcome to the Kraftwerk Simulator Wiki!
-
-You will start with three files
-* Powergrid (Contains the Backend)
-* KraftwerkFrontend (Contains the Frontend)
-* ConsumerEndpoint (Contains the Consumer Bot)
-
-You will find the solution for the Program in the KraftwerkFrontend folder.
-
 Frontened Interface:
 * Start/Stop Button: Stops/Starts the entire backend, while its stopped, Producers and Consumers can't change the energy value even if they call the 
   endpoint 
